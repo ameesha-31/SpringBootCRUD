@@ -4,4 +4,5 @@ import com.kodnest.learn.entity.Student;
 
 public interface StudentRepository extends JpaRepository<Student, Integer> {
 
+		Student findByEmail(String email);
 }

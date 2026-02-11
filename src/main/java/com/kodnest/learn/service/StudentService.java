@@ -4,6 +4,7 @@ import java.util.List;
 import java.util.Optional;
 
 import org.springframework.stereotype.Service;
+import org.springframework.web.bind.annotation.PathVariable;
 
 import com.kodnest.learn.entity.Student;
 import com.kodnest.learn.repository.StudentRepository;
@@ -34,6 +35,12 @@ public class StudentService {
     
     public void deleteStudent(int roll) {
 		studRepo.deleteById(roll);
+	}
+    
+
+	public Student getStudentbyEmail(String email) {
+		Student st = studRepo.findByEmail(email);
+		return st;
 	}
 	
 }

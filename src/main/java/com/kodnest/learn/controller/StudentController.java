@@ -45,4 +45,9 @@ public class StudentController {
     	return "Student is deleted";
     }
     
+    @GetMapping("/getemail/{email}")
+    public Student getStudentbyEmail(@PathVariable String email) {
+    	return studService.getStudentbyEmail(email);
+    }
+    
 }
